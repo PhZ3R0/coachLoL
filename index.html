@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coach LoL | Suba de Elo</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0c;
+            --card-bg: #151518;
+            --primary-gold: #c89b3c;
+            /* Cor clássica do LoL */
+            --text-white: #f0f0f0;
+            --hover-gold: #e1b34d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle, #1a1a1e 1px, transparent 1px);
+            background-size: 30px 30px;
+            color: var(--text-white);
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            padding: 40px 20px;
+            justify-content: space-between;
+            height: 100vh;
+
+
+        }
+
+
+        .profile-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 3px solid var(--primary-gold);
+            margin-bottom: 15px;
+            object-fit: cover;
+
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        p.subtitle {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .links-area {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        #whoami {
+            display: flex;
+            flex-direction: column;
+            padding: 40px;
+
+        }
+
+        #whoami>h1 {
+            text-align: center;
+
+        }
+
+        #whoami>p {
+            text-align: center;
+        }
+
+        #whoami>img {
+            margin: auto;
+
+        }
+
+        .link-card {
+            background-color: var(--card-bg);
+            border: 1px solid #333;
+            padding: 18px;
+            text-decoration: none;
+            color: var(--text-white);
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .link-card:hover {
+            border-color: var(--primary-gold);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(200, 155, 60, 0.2);
+        }
+
+        /* Destaque para o "Mais Vendido" */
+        .featured {
+            border: 1px solid var(--primary-gold);
+            background: linear-gradient(145deg, #151518, #1c1c22);
+        }
+
+        .badge {
+            background-color: var(--primary-gold);
+            color: #000;
+            font-size: 0.65rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            text-transform: uppercase;
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        .board {
+            background-color: var(--card-bg);
+            border: 1px solid #333;
+            padding: 18px;
+            text-decoration: none;
+            color: var(--text-white);
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .none {
+            display: none;
+        }
+
+        #content-area {
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        .boardvod {
+            margin: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <div id="content-area">
+        <h1>Primeiras aulas</h1>
+        <div class="board">
+            <p>Entrevista</p>
+            <p>
+                - Faço um perfil do jogador vendo seus mains e suas builds, depois vejo algumas métricas como
+                farm/placar de visão/kda</p>
+        </div>
+        <div class="board">
+
+            <p>Análide de VOD - 40 min</p>
+            <p>
+                Aqui eu vejo o aluno jogar e presto atenção tanto em conceitos de jogo quanto em vicios/comportamentos
+                que podem estar prejudicando o desempenho do mesmo.
+                Após do jogo eu começo citando os pontos na ordem que aparecem no jogo explicando com detalhes os pontos
+                a serem corrigidos e enaltecendo os pontos positivos do aluno.
+                Depois disso passo pro plano de ação
+            </p>
+        </div>
+        <div class="board">
+            <p>Plano de Ação</p>
+            <p>
+                Aqui eu foco em passar de 3 a 5 pontos pro aluno melhorar, com o foco em que ele melhore apenas esses
+                pontos e nisso passo também alguns treinos téoricos/práticos que encaixem nas necessidades do aluno
+            </p>
+        </div>
+    </div>
+
+    <nav class="links-area">
+
+        <a href="#" id="button" onclick="changeContent('quem-sou-eu')" class="link-card featured">
+            QUEM SOU EU
+        </a>
+        <a href="#" id="button" onclick="changeContent('meus-gatos')" class="link-card featured">
+            MEUS GATOS
+        </a>
+
+        <a href="#" class="link-card" onclick="changeContent('sessao-avulsa')">
+            SESSÃO AVULSA / ANÁLISE DE VOD
+        </a>
+
+        <a href="https://discord.com/users/418531891575259138" target="_blank" class="link-card">
+            DISCORD
+        </a>
+        <!-- 
+        <a href="#" class="link-card" style="opacity: 0.8; font-size: 0.9rem;">
+            RESULTADOS DOS ALUNOS
+        </a> -->
+
+    </nav>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
