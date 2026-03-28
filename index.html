@@ -167,71 +167,124 @@
 
         #content-area {
             transition: opacity 0.3s ease-in-out;
+
+
         }
 
         .boardvod {
             margin: 20px;
         }
+
+        #selectbox {
+            display: flex;
+
+
+        }
+
+        #content-area>#selectbox>section {
+            width: 250px;
+            height: 350px;
+            margin: 20px;
+            display: grid;
+            grid-template-rows: 3;
+
+
+        }
+
+        #content-area>#selectbox>section>p {
+            margin-top: 20%;
+        }
+
+        #selectbox>section {
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        #content-area>#selectbox>section>a {
+            text-decoration: none;
+
+        }
+
+        a:link {
+            text-decoration: none;
+        }
+
+        .price:hover {
+            border-color: darkmagenta;
+            box-shadow: 0 5px 15px rgba(200, 155, 60, 0.2);
+        }
+
+        .price {
+            align-self: flex-end;
+        }
+
+        .price a {
+            text-decoration: none;
+            color: white;
+        }
     </style>
 </head>
 
-<body>
 
 
 
-    <div id="content-area">
-        <h1>Primeiras aulas</h1>
-        <div class="board">
-            <p>Entrevista</p>
-            <p>
-                - Faço um perfil do jogador vendo seus mains e suas builds, depois vejo algumas métricas como
-                farm/placar de visão/kda</p>
-        </div>
-        <div class="board">
+<body></body>
 
-            <p>Análide de VOD - 40 min</p>
-            <p>
-                Aqui eu vejo o aluno jogar e presto atenção tanto em conceitos de jogo quanto em vicios/comportamentos
-                que podem estar prejudicando o desempenho do mesmo.
-                Após do jogo eu começo citando os pontos na ordem que aparecem no jogo explicando com detalhes os pontos
-                a serem corrigidos e enaltecendo os pontos positivos do aluno.
-                Depois disso passo pro plano de ação
-            </p>
-        </div>
-        <div class="board">
-            <p>Plano de Ação</p>
-            <p>
-                Aqui eu foco em passar de 3 a 5 pontos pro aluno melhorar, com o foco em que ele melhore apenas esses
-                pontos e nisso passo também alguns treinos téoricos/práticos que encaixem nas necessidades do aluno
-            </p>
-        </div>
+<div id="content-area">
+    <h1 style="text-align: center;">Formatos de Análise</h1>
+    <div id="selectbox">
+        <section class="link-card">
+            <h1>VOD Review</h1>
+            <p>Vejo seu VOD e analiso seus erros apontando onde você pode melhorar e indicando desde pontos como
+                mecânica até pontos de macro game.</p>
+            <a class="link-card price" href="https://discord.com/users/418531891575259138"
+                target="_blank">R$30</a></a>
+        </section>
+        <section class="link-card">
+            <h1>LIVE Review</h1>
+            <p>Vejo sua live e além de erros do seu jogo eu indico pontos de melhoria em seu comportamento e potenciais
+                vícios ao jogo</p>
+            <a class="link-card price" href="https://discord.com/users/418531891575259138"
+                target="_blank">R$45</a></a>
+        </section>
+        <section class="link-card">
+            <h1>Early Review</h1>
+            <p>Vejo seu early game e analiso os principais pontos que estão impedindo você de sair do começo de jogo com
+                vantagem.</p>
+            <a class="link-card price" href="https://discord.com/users/418531891575259138"
+                target="_blank">R$10</a></a>
+        </section>
+        <h3 style="color: crimson; position: absolute; left: 53.5%; bottom: 10%;">PROMOÇÃO</h3>
     </div>
 
-    <nav class="links-area">
+</div>
 
-        <a href="#" id="button" onclick="changeContent('quem-sou-eu')" class="link-card featured">
-            QUEM SOU EU
-        </a>
-        <a href="#" id="button" onclick="changeContent('meus-gatos')" class="link-card featured">
-            MEUS GATOS
-        </a>
+<nav class="links-area">
 
-        <a href="#" class="link-card" onclick="changeContent('sessao-avulsa')">
-            SESSÃO AVULSA / ANÁLISE DE VOD
-        </a>
+    <a href="#" id="button" onclick="changeContent('quem-sou-eu')" class="link-card featured">
+        QUEM SOU EU
+    </a>
+    <a href="#" id="button" onclick="changeContent('meus-gatos')" class="link-card featured">
+        MEUS GATOS
+    </a>
 
-        <a href="https://discord.com/users/418531891575259138" target="_blank" class="link-card">
-            DISCORD
-        </a>
-        <!-- 
+    <a href="#" class="link-card" onclick="changeContent('sessao-avulsa')">
+        SESSÃO AVULSA / ANÁLISE DE VOD
+    </a>
+
+    <a href="https://discord.com/users/418531891575259138" target="_blank" class="link-card">
+        DISCORD
+    </a>
+    <!-- 
         <a href="#" class="link-card" style="opacity: 0.8; font-size: 0.9rem;">
             RESULTADOS DOS ALUNOS
         </a> -->
 
-    </nav>
+</nav>
 
 
-    <script src="main.js"></script>
+<script src="main.js"></script>
 </body>
 
 </html>
